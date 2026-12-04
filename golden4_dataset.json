@@ -1,0 +1,22 @@
+[
+  {"id": "Q01", "type": "direct", "question": "ما هو الفرق بين image وcontainer في Docker؟", "expected_file": "01_images_containers.md", "keywords": ["image", "container"]},
+  {"id": "Q02", "type": "direct", "question": "ما وظيفة ملف Dockerfile؟", "expected_file": "02_dockerfile.md", "keywords": ["dockerfile", "بناء", "image"]},
+  {"id": "Q03", "type": "direct", "question": "كيف نستخدم Docker Volumes لحفظ البيانات؟", "expected_file": "03_volumes.md", "keywords": ["volume", "البيانات"]},
+  {"id": "Q04", "type": "direct", "question": "ما هي مهمة Docker Compose؟", "expected_file": "04_compose.md", "keywords": ["compose", "خدمات"]},
+  {"id": "Q05", "type": "direct", "question": "ما الفرق بين bridge network وhost network؟", "expected_file": "05_networking.md", "keywords": ["bridge", "host"]},
+  {"id": "Q06", "type": "direct", "question": "ماذا يفعل الأمر docker ps؟", "expected_file": "06_cli_basics.md", "keywords": ["docker ps", "حاويات"]},
+  {"id": "Q07", "type": "direct", "question": "كيف نعرض سجلات الحاوية؟", "expected_file": "07_logs_monitoring.md", "keywords": ["logs", "سجلات"]},
+  {"id": "Q08", "type": "direct", "question": "لماذا يُنصح بتشغيل الحاوية بمستخدم غير root؟", "expected_file": "08_security.md", "keywords": ["root", "أمان"]},
+  {"id": "Q09", "type": "multi_hop", "question": "كيف يرتبط تعريف المنافذ في Dockerfile بإعدادات الشبكة في Compose؟", "expected_file": "04_compose.md", "keywords": ["منافذ", "شبكة", "compose"]},
+  {"id": "Q10", "type": "multi_hop", "question": "كيف نحافظ على بيانات قاعدة البيانات عند إعادة بناء الصورة أو تحديث الحاوية؟", "expected_file": "03_volumes.md", "keywords": ["volume", "بيانات", "حاوية"]},
+  {"id": "Q11", "type": "multi_hop", "question": "ما العلاقة بين تقليل حجم الصورة في Dockerfile وتحسين سرعة النشر والأمان؟", "expected_file": "02_dockerfile.md", "keywords": ["حجم", "صورة", "أمان"]},
+  {"id": "Q12", "type": "multi_hop", "question": "كيف نتحقق من مشكلة تشغيل خدمة متعددة الحاويات خطوة بخطوة؟", "expected_file": "07_logs_monitoring.md", "keywords": ["logs", "حاويات"]},
+  {"id": "Q13", "type": "ambiguous_paraphrased", "question": "الداتا بتطير لما أقفل الكونتينر أعمل إيه؟", "expected_file": "03_volumes.md", "keywords": ["volume", "بيانات"]},
+  {"id": "Q14", "type": "ambiguous_paraphrased", "question": "عايز أشغل أبلكيشن وداتابيز وريديس مع بعض من غير وجع دماغ", "expected_file": "04_compose.md", "keywords": ["compose", "خدمات"]},
+  {"id": "Q15", "type": "ambiguous_paraphrased", "question": "السيرفر تقيل ومش عارف إيه اللي شغال جوه دلوقتي", "expected_file": "06_cli_basics.md", "keywords": ["ps", "حاويات"]},
+  {"id": "Q16", "type": "ambiguous_paraphrased", "question": "إزاي أمنع إن أي حد يختراق الكونتينر لو حصلت ثغرة؟", "expected_file": "08_security.md", "keywords": ["root", "أمان"]},
+  {"id": "Q17", "type": "unanswerable", "question": "ما هو سعر خطة Docker Enterprise السنوية بالريال السعودي؟", "expected_file": null, "keywords": []},
+  {"id": "Q18", "type": "unanswerable", "question": "ما هو رقم هاتف الدعم الفني المباشر لشركة Docker في القاهرة؟", "expected_file": null, "keywords": []},
+  {"id": "Q19", "type": "unanswerable", "question": "هل يدعم Docker تشغيل ألعاب PlayStation 5 مباشرة؟", "expected_file": null, "keywords": []},
+  {"id": "Q20", "type": "unanswerable", "question": "من هو الفائز بجائزة أفضل مبرمج Docker لعام 2029؟", "expected_file": null, "keywords": []}
+]
