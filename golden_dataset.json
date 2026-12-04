@@ -1,0 +1,25 @@
+[
+  {"id": 1, "type": "direct", "question": "سؤال مباشر 1 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 1", "expected_source": "document.pdf", "expected_page": 1, "answerable": true},
+  {"id": 2, "type": "direct", "question": "سؤال مباشر 2 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 2", "expected_source": "document.pdf", "expected_page": 1, "answerable": true},
+  {"id": 3, "type": "direct", "question": "سؤال مباشر 3 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 3", "expected_source": "document.pdf", "expected_page": 2, "answerable": true},
+  {"id": 4, "type": "direct", "question": "سؤال مباشر 4 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 4", "expected_source": "document.pdf", "expected_page": 2, "answerable": true},
+  {"id": 5, "type": "direct", "question": "سؤال مباشر 5 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 5", "expected_source": "document.pdf", "expected_page": 3, "answerable": true},
+  {"id": 6, "type": "direct", "question": "سؤال مباشر 6 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 6", "expected_source": "document.pdf", "expected_page": 3, "answerable": true},
+  {"id": 7, "type": "direct", "question": "سؤال مباشر 7 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 7", "expected_source": "document.pdf", "expected_page": 4, "answerable": true},
+  {"id": 8, "type": "direct", "question": "سؤال مباشر 8 من المستند؟", "expected_answer": "الإجابة الصحيحة المباشرة 8", "expected_source": "document.pdf", "expected_page": 5, "answerable": true},
+
+  {"id": 9, "type": "multi_part", "question": "سؤال إجابته متفرقة على أكتر من جزء 1؟", "expected_answer": "تجميع الإجابة من أكتر من مقطع/صفحة", "expected_source": "document.pdf", "expected_page": 2, "answerable": true},
+  {"id": 10, "type": "multi_part", "question": "سؤال إجابته متفرقة على أكتر من جزء 2؟", "expected_answer": "تجميع الإجابة من أكتر من مقطع/صفحة", "expected_source": "document.pdf", "expected_page": 4, "answerable": true},
+  {"id": 11, "type": "multi_part", "question": "سؤال إجابته متفرقة على أكتر من جزء 3؟", "expected_answer": "تجميع الإجابة من أكتر من مقطع/صفحة", "expected_source": "document.pdf", "expected_page": 6, "answerable": true},
+  {"id": 12, "type": "multi_part", "question": "سؤال إجابته متفرقة على أكتر من جزء 4؟", "expected_answer": "تجميع الإجابة من أكتر من مقطع/صفحة", "expected_source": "document.pdf", "expected_page": 7, "answerable": true},
+
+  {"id": 13, "type": "ambiguous_rephrased", "question": "سؤال بصياغة مختلفة أو غامض نسبياً 1؟", "expected_answer": "الإجابة المطابقة في المستند", "expected_source": "document.pdf", "expected_page": 2, "answerable": true},
+  {"id": 14, "type": "ambiguous_rephrased", "question": "سؤال بصياغة مختلفة أو غامض نسبياً 2؟", "expected_answer": "الإجابة المطابقة في المستند", "expected_source": "document.pdf", "expected_page": 3, "answerable": true},
+  {"id": 15, "type": "ambiguous_rephrased", "question": "سؤال بصياغة مختلفة أو غامض نسبياً 3؟", "expected_answer": "الإجابة المطابقة في المستند", "expected_source": "document.pdf", "expected_page": 5, "answerable": true},
+  {"id": 16, "type": "ambiguous_rephrased", "question": "سؤال بصياغة مختلفة أو غامض نسبياً 4؟", "expected_answer": "الإجابة المطابقة في المستند", "expected_source": "document.pdf", "expected_page": 6, "answerable": true},
+
+  {"id": 17, "type": "unanswerable", "question": "سؤال غير موجود في المستند 1؟", "expected_answer": "مش موجود في المستند", "expected_source": null, "expected_page": null, "answerable": false},
+  {"id": 18, "type": "unanswerable", "question": "سؤال غير موجود في المستند 2؟", "expected_answer": "مش موجود في المستند", "expected_source": null, "expected_page": null, "answerable": false},
+  {"id": 19, "type": "unanswerable", "question": "سؤال غير موجود في المستند 3؟", "expected_answer": "مش موجود في المستند", "expected_source": null, "expected_page": null, "answerable": false},
+  {"id": 20, "type": "unanswerable", "question": "سؤال غير موجود في المستند 4؟", "expected_answer": "مش موجود في المستند", "expected_source": null, "expected_page": null, "answerable": false}
+]
