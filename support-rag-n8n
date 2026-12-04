@@ -1,0 +1,8 @@
+support-rag-n8n/
+├── kb_docs/               # 10 ملفات توثيق عامة (مثال: Docker)
+├── app.py                 # RAG API (نقطة النهاية /ask ترجع answer, sources, status)
+├── workflow.json          # تصدير Workflow n8n (Webhook -> HTTP Request -> IF -> Escalate/Reply)
+├── golden_dataset.json    # 20 سؤال (8 مباشرة، 4 متفرقة، 4 غامضة، 4 بدون إجابة)
+├── evaluate.py            # تقييم نسختين + تحسين واحد + إخراج أرقام حقيقية
+├── requirements.txt       # المكتبات المطلوبة
+└── README.md              # الشرح، التشغيل في 4 خطوات، جدول التقييم، وحدود النظام
